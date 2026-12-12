@@ -1,0 +1,5 @@
+yaml
+application:
+  name: Employee-Portal
+  version: 1.0
+  environment: development
